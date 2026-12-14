@@ -1,16 +1,43 @@
-## Hi there 👋
+# Omar Ahmed Abdelfattah
 
-<!--
-**omarelkady113-cpu/omarelkady113-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Information Systems senior and aspiring Systems Analyst & Front-End Developer.
 
-Here are some ideas to get you started:
+I turn problems into clear interfaces. I am building real skills, one project at a time, and documenting the journey from the beginning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current build
+
+- HTML + CSS — building
+- Next skill: JavaScript — loading...
+
+## Skills
+
+**Analysis & Design**
+- Systems analysis and requirements
+- Figma
+- UI/UX design
+- Arabic-first, RTL interfaces
+
+**Front-End**
+- HTML5
+- CSS
+- Responsive layouts
+
+**Data & Tools**
+- SQL and MySQL
+- PHP
+- Microsoft Excel and Access
+- C++ fundamentals
+- Git, GitHub, and VS Code
+
+## Currently learning
+
+- JavaScript
+- Bootstrap and Tailwind CSS
+- React, TypeScript, and Next.js
+- Node.js fundamentals
+
+## How I work
+
+Every skill I add here should have a real project behind it. I care about clear requirements, consistent design, honest progress, and reviewing the details before calling work finished.
+
+[LinkedIn](https://www.linkedin.com/in/omar-ahmed-alqadi/)
